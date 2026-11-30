@@ -27,7 +27,6 @@ TIMEOUT = 15
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 
 CAPTIONS = [
-    "Cet animal te regarde avec de grandes attentes.",
     "Ce mail s'autodétruira dans... non, finalement il reste là.",
     "Je ne dis pas que cet animal te ressemble. Je le pense très fort.",
     "Mise à jour du dossier : Mmmmm non je continue.",
@@ -45,9 +44,12 @@ CAPTIONS = [
     "J'aime beaucoup la personne que tu es.",
     "Il y a des gens qu'on apprécie. Et puis il y a toi.",
     "Je pense que les couchers de soleil sont un peu jaloux de toi.",
-    "J'aimerais bien être aussi pendant mes examens que je le suis du fait que tu es jolie.",
     "Le monde est plus sympa avec des personnes comme toi dedans.",
-    
+    "Sans toi le monde est moche",
+    "Prends soin de toi, j'ai pas de modèle de rechange.",
+    "Cet animal a étudié ton dossier. Verdict : beaucoup trop attachante.",
+    "Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
+    "Tu prends beaucoup de place dans ma tête pour quelqu'un qui paie pas de loyer.",
 ]
 
 def photo_chat():

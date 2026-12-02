@@ -27,12 +27,7 @@ TIMEOUT = 15
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 
 CAPTIONS = [
-    "Ce mail s'autodétruira dans... non, finalement il reste là.",
-    "Je ne dis pas que cet animal te ressemble. Je le pense très fort.",
-    "Mise à jour du dossier : Mmmmm non je continue.",
-    "comment ça va ?",
     "j'aurais kiffer qu'on aille au zoo, le problème c'est que j'ai peur qu'ils te gardent",
-    "J'ai failli t'envoyer un poème, mais je sais pas écrire de poèmes.",
     "Cet animal te dit bonne journée. Moi aussi, mais lui est plus mignon.",
     "je crois que l'animal dit que tu dois être heureuse aujourd'hui. je traduis comme je peux :)",
     "J'espère que ta journée se passe aussi bien que tu le mérites.",
@@ -43,14 +38,29 @@ CAPTIONS = [
     "J'espère que quelque chose de bien t'arrivera aujourd'hui.",
     "J'aime beaucoup la personne que tu es.",
     "Il y a des gens qu'on apprécie. Et puis il y a toi.",
-    "Je pense que les couchers de soleil sont un peu jaloux de toi.",
+    "Je pense que les couchers de soleil sont un peu jaloux de toi car t'es belle de ouff genre un trucccc .",
     "Le monde est plus sympa avec des personnes comme toi dedans.",
     "Sans toi le monde est moche",
     "Prends soin de toi, j'ai pas de modèle de rechange.",
     "Cet animal a étudié ton dossier. Verdict : beaucoup trop attachante.",
     "Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
     "Tu prends beaucoup de place dans ma tête pour quelqu'un qui paie pas de loyer.",
-]
+    "a force de te voir, j'ai l'impression que le monde est plus beau.",
+    "tu es mon soleil, a chaque fois que je te vois , j'ai mal aux yeux (tellement tu es lumineuse)",
+
+    "chaque personne que vous rencontrez est en train de mener un combat dont vous ne savez rien. Soyez toujours gentil. Robin Williams",
+    "Historique google d'un chat: -Comment attraper le point rouge ?",
+    "Historique google d'un chat: -HumainGPT",
+    "Historique google d'un chat: -Top 7 des meilleurs endroits pour chier dans la maison Top 7 Faaavééé",
+    "Historique google d'un chat: -L'eau des toilettres est-elle potable ?",
+    "Historique Google d'un chat : Top 10 des objets à faire tomber d'une étagère quand personne ne regarde",
+    "Historique Google d'un chat : Différence entre câlin et tentative d'assassinat par étouffement",
+    "Je t'aime bien. Genre beaucoup. Genre vraiment beaucoup. Genre ça devient gênant.",
+    "J'aurais aimé t'emmener au musée, mais les œuvres d'arts allaient complexer.",
+    "J'ai appelé le 17 pour signaler un vol. Tu m'as volé mon cœur.",
+    ""
+
+]   
 
 def photo_chat():
     r = requests.get("https://api.thecatapi.com/v1/images/search", timeout=TIMEOUT)

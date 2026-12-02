@@ -58,7 +58,12 @@ CAPTIONS = [
     "Je t'aime bien. Genre beaucoup. Genre vraiment beaucoup. Genre ça devient gênant.",
     "J'aurais aimé t'emmener au musée, mais les œuvres d'arts allaient complexer.",
     "J'ai appelé le 17 pour signaler un vol. Tu m'as volé mon cœur.",
-    ""
+    "Je crois qu'on devrait apprendre à se connaître. Pour la science.",
+    "peut-être que quand ce texte sera lu, je serai au mexique, mais je voulais te dir que tu me manques dans tout les cas",
+    "tu penses à quoi en ce moment ? ",
+    "pense à boire de l'eau ",
+
+    
 
 ]   
 

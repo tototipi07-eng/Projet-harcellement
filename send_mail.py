@@ -47,7 +47,6 @@ CAPTIONS = [
     "Tu prends beaucoup de place dans ma tête pour quelqu'un qui paie pas de loyer.",
     "a force de te voir, j'ai l'impression que le monde est plus beau.",
     "tu es mon soleil, a chaque fois que je te vois , j'ai mal aux yeux (tellement tu es lumineuse)",
-
     "chaque personne que vous rencontrez est en train de mener un combat dont vous ne savez rien. Soyez toujours gentil. Robin Williams",
     "Historique google d'un chat: -Comment attraper le point rouge ?",
     "Historique google d'un chat: -HumainGPT",
@@ -62,9 +61,6 @@ CAPTIONS = [
     "peut-être que quand ce texte sera lu, je serai au mexique, mais je voulais te dir que tu me manques dans tout les cas",
     "tu penses à quoi en ce moment ? ",
     "pense à boire de l'eau ",
-
-    
-
 ]   
 
 def photo_chat():

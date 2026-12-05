@@ -14,10 +14,7 @@ import requests
 
 COUNTER_FILE = Path(__file__).parent / "counter.json"
 
-
 SITE_URL = "https://tototipi07-eng.github.io/Projet-harcellement/"
-
-
 FALLBACK_URL = "https://raw.githubusercontent.com/tototipi07-eng/Projet-harcellement/main/secours.jpg"
 
 SENDER_NAME = "Projet Harcèlement"
@@ -30,23 +27,24 @@ CAPTIONS = [
     "j'aurais kiffer qu'on aille au zoo, le problème c'est que j'ai peur qu'ils te gardent",
     "Cet animal te dit bonne journée. Moi aussi, mais lui est plus mignon.",
     "je crois que l'animal dit que tu dois être heureuse aujourd'hui. je traduis comme je peux :)",
-    "J'espère que ta journée se passe aussi bien que tu le mérites.",
+    #"J'espère que ta journée se passe aussi bien que tu le mérites.",
     "Il y a des personnes qu'on croise, et puis il y a celles qu'on est content d'avoir rencontrées.",
-    "Je crois que tu oublies parfois à quel point tu peux être géniale.",
+    #"Je crois que tu oublies parfois à quel point tu peux être géniale.",
     "Message rapide pour te souhaiter une bonne journée.",
-    "Il fallait bien que quelqu'un te rappelle que tu es incroyable.",
+    #"Il fallait bien que quelqu'un te rappelle que tu es incroyable.",
     "J'espère que quelque chose de bien t'arrivera aujourd'hui.",
-    "J'aime beaucoup la personne que tu es.",
+    #"J'aime beaucoup la personne que tu es.",
     "Il y a des gens qu'on apprécie. Et puis il y a toi.",
-    "Je pense que les couchers de soleil sont un peu jaloux de toi car t'es belle de ouff genre un trucccc .",
-    "Le monde est plus sympa avec des personnes comme toi dedans.",
-    "Sans toi le monde est moche",
+    #"Je pense que les couchers de soleil sont un peu jaloux de toi car t'es belle de ouff genre un trucccc .",
+    #"Le monde est plus sympa avec des personnes comme toi dedans.",
+    #"Sans toi le monde est moche",
     "Prends soin de toi, j'ai pas de modèle de rechange.",
     "Cet animal a étudié ton dossier. Verdict : beaucoup trop attachante.",
-    "Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
+    #"Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
     "Tu prends beaucoup de place dans ma tête pour quelqu'un qui paie pas de loyer.",
-    "a force de te voir, j'ai l'impression que le monde est plus beau.",
-    "tu es mon soleil, a chaque fois que je te vois , j'ai mal aux yeux (tellement tu es lumineuse)",
+
+    #"a force de te voir, j'ai l'impression que le monde est plus beau.",
+    "tu es mon soleil, a chaque fois que je te vois , j'ai mal aux yeux",
     "chaque personne que vous rencontrez est en train de mener un combat dont vous ne savez rien. Soyez toujours gentil. Robin Williams",
     "Historique google d'un chat: -Comment attraper le point rouge ?",
     "Historique google d'un chat: -HumainGPT",
@@ -54,13 +52,27 @@ CAPTIONS = [
     "Historique google d'un chat: -L'eau des toilettres est-elle potable ?",
     "Historique Google d'un chat : Top 10 des objets à faire tomber d'une étagère quand personne ne regarde",
     "Historique Google d'un chat : Différence entre câlin et tentative d'assassinat par étouffement",
-    "Je t'aime bien. Genre beaucoup. Genre vraiment beaucoup. Genre ça devient gênant.",
-    "J'aurais aimé t'emmener au musée, mais les œuvres d'arts allaient complexer.",
-    "J'ai appelé le 17 pour signaler un vol. Tu m'as volé mon cœur.",
+    #"Je t'aime bien. Genre beaucoup. Genre vraiment beaucoup. Genre ça devient gênant.",
+    "tu connais la valuer d'un moment que lorsque que ça devient un souvenir",
+    "wow tu dois venir du ciel parce que la juste t'as pas raté",
+    #"J'ai appelé le 17 pour signaler un vol. Tu m'as volé mon cœur.",
     "Je crois qu'on devrait apprendre à se connaître. Pour la science.",
-    "peut-être que quand ce texte sera lu, je serai au mexique, mais je voulais te dir que tu me manques dans tout les cas",
+    #"peut-être que quand ce texte sera lu, je serai au mexique, mais je voulais te dir que tu me manques dans tout les cas",
     "tu penses à quoi en ce moment ? ",
     "pense à boire de l'eau ",
+
+    #"Alerte météo : risque élevé de penser à toi aujourd'hui."
+    "proverbe: Tout paraît impossible jusqu'à ce que quelqu'un le fasse. Puis ça devient un tuto YouTube.",
+    "Chaque jour, quelqu'un regarde une porte sur laquelle il est écrit 'tirer' et il pousse comme un con.",
+    "Historique Google d'un escargot : Comment aller plus vite",
+    "Historique Google d'un panda : Est-ce qu'on peut dormir plus de 24 heures par jour ?",
+    "Pensée inutile du jour : une lasagne est-elle un gâteau de pâtes ?",
+
+    "Pensée inutile du jour : si les tomates sont des fruits, le ketchup est-il un jus de fruit ?",
+
+    "Pensée inutile du jour : pourquoi les pizzas sont vendues dans des boîtes carrées ?",
+    "Historique Google d'une girafe : Mal de gorge permanence normal ?",
+    "Historique Google d'un castor : Barrage tuto débutant",
 ]   
 
 def photo_chat():

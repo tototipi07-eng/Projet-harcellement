@@ -40,7 +40,7 @@ CAPTIONS = [
     "Sans toi le monde est moche",
     "Prends soin de toi, j'ai pas de modèle de rechange.",
     "Cet animal a étudié ton dossier. Verdict : beaucoup trop attachante.",
-    #"Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
+    "Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
     "Tu prends beaucoup de place dans ma tête pour quelqu'un qui paie pas de loyer.",
     "a force de te voir, j'ai l'impression que le monde est plus beau.",
     #"tu es mon soleil, a chaque fois que je te vois , j'ai mal aux yeux",
@@ -59,7 +59,8 @@ CAPTIONS = [
     "peut-être que quand ce texte sera lu, je serai au mexique, mais je voulais te dir que tu me manques dans tout les cas",
     "tu penses à quoi en ce moment ? ",
     #"pense à boire de l'eau ",
-    "Alerte météo : risque élevé de penser à toi aujourd'hui."
+    "Alerte météo : risque élevé de penser à toi aujourd'hui.",
+
     #"proverbe: Tout paraît impossible jusqu'à ce que quelqu'un le fasse. Puis ça devient un tuto YouTube.",
     #"Chaque jour, quelqu'un regarde une porte sur laquelle il est écrit 'tirer' et il pousse comme un con.",
     #"Historique Google d'un escargot : Comment aller plus vite",

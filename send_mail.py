@@ -30,7 +30,7 @@ CAPTIONS = [
     "Message rapide pour te souhaiter une bonne journée.",
     "Il fallait bien que quelqu'un te rappelle que tu es incroyable.",
     "J'aime beaucoup la personne que tu es.",
-    "Il y a des gens qu'on apprécie. Et puis il y a toi.",
+    #"Il y a des gens qu'on apprécie. Et puis il y a toi.",
     "Le monde est plus sympa avec des personnes comme toi dedans.",
     "Cet animal a étudié ton dossier. Verdict : beaucoup trop attachante.",
     "Ce message ne sert à rien, à part te rappeler que quelqu'un pense à toi.",
@@ -43,14 +43,17 @@ CAPTIONS = [
 
     "Peu importe quand ou où je suis, quand tu m'écris, je souris.", 
     "Quand on se prend dans les bras, j’adore cette seconde où je te sens décider que ça va durer encore un peu.",
+
     "Avant toi, j’avais l’impression d’avoir tout. Avec toi, j’ai l’impression de n’avoir plus besoin de rien.",
     "Bonjour toi. Juste un petit mail pour te dire que tu es ma pensée préférée.",
+    
     "J'espère que ta journée sera aussi douce que ton sourire de golden .",
     "Tu rends mes journées ordinaires beaucoup moins ordinaires.",
     "Je t'envoie un câlin. Il n'a pas de date d'expiration.",
     "Rappel du jour : tu es belle, tu es drôle, et j'ai de la chance.",
     "Tu sais ce qui t'irait très bien aujourd'hui ? Mes bras autour de toi.",
     "J'espère que tu souris en lisant ça. Sinon, recommence.",
+    "même si tu as dit que je resemble à regelegorila, je t'aime quand même",
     "Je ne sais pas ce que tu fais là, maintenant, mais tu me manques un peu.",
     #"j'aurais kiffer qu'on aille au zoo, le problème c'est que j'ai peur qu'ils te gardent",
     #"je crois que l'animal dit que tu dois être heureuse aujourd'hui. je traduis comme je peux :)",
